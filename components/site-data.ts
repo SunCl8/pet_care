@@ -1,6 +1,7 @@
 export const navLinks = [
   { href: "#services", label: "服务" },
   { href: "#pricing", label: "价格" },
+  { href: "#testimonials", label: "评价" },
   { href: "#process", label: "流程" },
   { href: "#contact", label: "预约" },
 ] as const;
@@ -54,6 +55,57 @@ export const pricingRows = [
     title: "猫咪安抚洗护",
     detail: "低噪吹干，适合短毛和长毛猫",
     price: "¥168 起",
+  },
+] as const;
+
+export const testimonials = [
+  {
+    name: "周女士",
+    pet: "比熊 Lucky",
+    rating: "★★★★★",
+    quote:
+      "以前洗完总是炸毛，这次回家还能保持蓬松弧度。美容师会先问皮肤状况，连耳朵和足底都整理得很细。",
+    tag: "造型精修",
+  },
+  {
+    name: "林先生",
+    pet: "英短 Mochi",
+    rating: "★★★★★",
+    quote:
+      "我家猫很怕吹风，店里分段安抚，整个过程比预想安静很多。接回来的时候毛很顺，也没有香精味。",
+    tag: "猫咪安抚洗护",
+  },
+  {
+    name: "陈女士",
+    pet: "金毛 奶盖",
+    rating: "★★★★★",
+    quote:
+      "大狗洗护最怕赶时间，这里会拍照记录打结位置，还告诉我怎么在家梳后腿和尾巴，服务很踏实。",
+    tag: "大型犬洗护",
+  },
+  {
+    name: "许先生",
+    pet: "柯基 豆包",
+    rating: "★★★★★",
+    quote:
+      "预约准时，到店先评估再报价，没有临时加项。洗完脚底干净，指甲长度也刚好，狗子走路舒服很多。",
+    tag: "基础护理",
+  },
+  {
+    name: "王女士",
+    pet: "布偶 Luna",
+    rating: "★★★★★",
+    quote:
+      "长毛猫打结处理得很耐心，没有一刀剪秃。回访还提醒我换季梳毛频率，感觉是真的懂猫。",
+    tag: "长毛护理",
+  },
+  {
+    name: "赵女士",
+    pet: "泰迪 Momo",
+    rating: "★★★★★",
+    quote:
+      "造型沟通很细，会结合脸型和活动习惯修剪。拍照特别上镜，家里人都说这次像换了个小明星。",
+    tag: "萌宠造型",
   },
 ] as const;
 
