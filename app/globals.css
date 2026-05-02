@@ -420,8 +420,8 @@ section {
 
 .booking {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(330px, 0.8fr);
-  gap: 18px;
+  grid-template-columns: 1fr;
+  gap: 14px;
   padding: 18px;
   border-radius: 12px;
   color: #fff;
@@ -474,7 +474,7 @@ section {
 
 .map-card {
   display: flex;
-  min-height: 460px;
+  min-height: 360px;
   flex-direction: column;
   justify-content: flex-end;
   padding: 24px;
